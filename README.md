@@ -1,62 +1,157 @@
-# Mahboob Alam
-**Aspiring AI/ML Engineer | Python Developer**
+# 🌟 GitHub Profile README
 
-Electrical and Electronics Engineering undergraduate at **KPR Institute of Engineering and Technology (KPRIET)**, focused on building practical AI/ML applications. I enjoy working across machine learning, NLP, computer vision, deep learning, and backend development.
+<div align="center">
 
-I'm currently strengthening my engineering fundamentals and looking for **AI/ML internship and entry-level opportunities** where I can learn, contribute, and build useful products.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=200&section=header&text=Mahboob%20Alam&fontSize=50&fontColor=58a6ff&fontAlignY=38&desc=EEE%20Student%20%7C%20AI%2FML%20%7C%20Embedded%20Systems&descSize=16&descAlignY=58&descColor=8b949e" />
 
-## Featured Projects
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=Building+at+the+intersection+of+AI+%26+Embedded;EEE+Student+%40+KPRIET%2C+Tamil+Nadu;Clean+Code.+Clear+Thinking.+Consistent+Growth.;Learning+Today%2C+Building+Tomorrow.)](https://git.io/typing-svg)
 
-### [ATS Resume Analyzer](https://github.com/mahboob-alam2027/ATS-RESUME-ANALYZER)
-An AI-assisted resume analysis application that extracts resume content, compares it with job descriptions, and provides structured feedback.
-- PDF/DOCX parsing, ATS-style scoring, and job-description comparison.
-- NLP and semantic similarity using spaCy and Sentence Transformers.
-- Streamlit frontend, FastAPI backend, Supabase authentication and analysis history.
-- **Stack:** Python, FastAPI, Streamlit, spaCy, Sentence Transformers, Groq, Supabase.
+![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-3fb950?style=flat-square\&logo=statuspage\&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-58a6ff?style=flat-square\&logo=googlemaps\&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-AI%20%7C%20Embedded%20Systems-1f6feb?style=flat-square)
 
-### [Text Summarizer — Fine-Tuned T5](https://github.com/mahboob-alam2027/Text_Summarizer_App)
-An abstractive text summarization app built around a T5 model fine-tuned on the SAMSum dialogue summarization dataset.
-- Fine-tuning and inference with PyTorch and Hugging Face Transformers.
-- FastAPI backend with a responsive HTML/CSS/JavaScript interface.
-- **Stack:** Python, PyTorch, Transformers, T5, FastAPI.
+</div>
 
-### [SnapClass — AI Classroom Attendance](https://github.com/mahboob-alam2027/SnapClass-Smart-AI-Powered-Classroom-Attendance-System)
-A classroom attendance application that identifies registered students from classroom images and helps teachers manage attendance.
-- Dlib face detection and 128-dimensional facial embeddings.
-- Linear SVM classification with distance-based identity verification.
-- Teacher/student portals, subject enrolment, and Supabase-backed records.
-- Includes an experimental voice-attendance pipeline that needs further testing.
-- **Stack:** Python, Streamlit, Dlib, Scikit-learn, NumPy, Supabase, PostgreSQL.
+---
 
-### [Flappy Bird AI — Deep Q-Learning](https://github.com/mahboob-alam2027/Flappy-Bird-Deep-q-Larning)
-A reinforcement learning project in which a DQN agent learns to play Flappy Bird through interaction with the environment.
-- Implements experience replay, a target network, and epsilon-greedy exploration.
-- **Stack:** Python, PyTorch, Gymnasium.
+## 👨‍💻 About Me
 
-### More Projects
-- [E-commerce Customer Segmentation](https://github.com/mahboob-alam2027/E-commerce-Customer-Segmentation-System) — customer clustering with K-Means, hierarchical clustering, PCA, and feature engineering.
-- [Deep Learning Practice](https://github.com/mahboob-alam2027/Deep-Learning) — hands-on notebooks and implementations covering clustering and ANN regression.
-- [Electrical Engineering Projects](https://github.com/mahboob-alam2027/Electrical-Engineering-Project) — MATLAB/Simulink models and engineering simulations.
+```yaml
+Name       : Mahboob Alam
+Education  : B.E. Electrical & Electronics Engineering
+College    : KPR Institute of Engineering and Technology (KPRIET)
+Batch      : 2023 - 2027
+Year       : Final Year
+Location   : Tamil Nadu, India
 
-## Technical Skills
+Interests:
+  - Artificial Intelligence & Machine Learning
+  - Embedded Systems
+  - Data Structures & Algorithms
+  - Web Development
 
-- **Languages:** Python, C++
-- **Machine Learning & Deep Learning:** Scikit-learn, PyTorch, Hugging Face Transformers, Dlib
-- **NLP & Data:** spaCy, Sentence Transformers, NumPy, Pandas
-- **Backend & Applications:** FastAPI, Streamlit
-- **Database & Tools:** Supabase, PostgreSQL, Git, GitHub, Jupyter
+Languages:
+  - Python
+  - C++
+  - HTML
+  - CSS
 
-## Currently Building
-**AI Gym Trainer** — a project in development exploring AI-assisted fitness and workout guidance. More technical details will be added as implementation progresses.
+Current Goals:
+  - Build impactful AI projects
+  - Strengthen DSA skills
+  - Explore Embedded + AI integration
+  - Prepare for software and AI roles
+```
 
-## Education
-**B.E. — Electrical and Electronics Engineering**  
-KPR Institute of Engineering and Technology (KPRIET)  
-2023–2027 | Tamil Nadu, India
+---
 
-## Connect
-- [LinkedIn](https://linkedin.com/in/mahboob-alam01)
-- [GitHub](https://github.com/mahboob-alam2027)
-- [LeetCode](https://leetcode.com/u/MahboobAlam/)
-- [HackerRank](https://www.hackerrank.com/profile/hi_alam1740)
-- [Email](mailto:alam.official2027@gmail.com)
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge\&logo=python\&logoColor=58a6ff)
+![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge\&logo=cplusplus\&logoColor=58a6ff)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge\&logo=html5\&logoColor=58a6ff)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge\&logo=css3\&logoColor=58a6ff)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge\&logo=tensorflow\&logoColor=58a6ff)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge\&logo=numpy\&logoColor=58a6ff)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge\&logo=pandas\&logoColor=58a6ff)
+![Jupyter](https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge\&logo=jupyter\&logoColor=58a6ff)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge\&logo=git\&logoColor=58a6ff)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge\&logo=github\&logoColor=58a6ff)
+
+</div>
+
+---
+<!--
+## 🚀 Featured Projects
+
+| Project                   | Description                                                             | Technologies               |
+| ------------------------- | ----------------------------------------------------------------------- | -------------------------- |
+| 🪖 Smart Safety Helmet    | Industrial safety helmet with gas, fire, temperature and fall detection | Embedded Systems, C++, IoT |
+| 🤟 Sign Language Detector | Real-time hand gesture recognition with text and speech output          | Python, OpenCV, ML         |
+| 📧 Spam Mail Detector     | NLP-based spam classification model                                     | Python, Machine Learning   |
+| 🤖 AI Chatbot             | Conversational AI assistant using NLP techniques                        | Python, AI                 |
+
+-->
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mahboob-alam2027&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mahboob-alam2027&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+* 🤖 Artificial Intelligence & Machine Learning
+* 📚 Data Structures & Algorithms
+* ⚡ Embedded Systems Development
+* 🌐 Full Stack Development
+* 🧠 Problem Solving & System Design
+
+---
+
+## 🎯 2026 Goals
+
+* Complete advanced AI/ML projects
+* Achieve consistent LeetCode progress
+* Contribute to Open Source
+* Build industry-ready portfolio projects
+* Secure a strong internship or placement opportunity
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/mahboob-alam01">
+  <img src="https://img.shields.io/badge/LinkedIn-mahboob--alam01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/MahboobAlam/">
+  <img src="https://img.shields.io/badge/LeetCode-MahboobAlam-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/hi_alam1740">
+  <img src="https://img.shields.io/badge/HackerRank-hi__alam1740-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+</a>
+
+<a href="mailto:alam.official2027@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-alam.official2027%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+
+[![Mahboob's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mahboob-alam2027\&theme=github-dark\&hide_border=true\&bg_color=0d1117\&color=58a6ff\&line=58a6ff\&point=58a6ff)](https://github.com/mahboob-alam2027)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Quote
+
+*"Clean code. Clear thinking. Consistent growth."*
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=mahboob-alam2027\&style=flat-square\&color=58a6ff\&label=Profile+Views)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=footer" />
+
+</div>
